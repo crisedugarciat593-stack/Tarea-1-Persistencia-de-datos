@@ -1,37 +1,35 @@
 package modelo;
 
-import jakarta.persistence.Column;
-import jakarta.persistence.Entity;
-import jakarta.persistence.Id;
-import jakarta.persistence.Table;
+import jakarta.persistence.*;
 
 @Entity
 @Table(name = "tb_configuracion_usuario")
 public class ConfiguracionUsuario {
-    
+
     @Id
     @Column(name = "usr_id", nullable = false)
     private String idUsuario;
 
     @Column(name = "usr_ruta_logo")
     private String rutaLogo;
-    
+
     @Column(name = "usr_ruta_firma")
     private String rutaFirmaElectronica;
-    
+
     @Column(name = "usr_smtp")
     private String configuracionSmtp;
 
-    // Constructor vacío (Requerido por JPA)
+    // Lado inverso de la relación 1 a 1 con Emisor
+    @OneToOne(mappedBy = "configuracion")
+    private Emisor emisor;
+
     public ConfiguracionUsuario() {
     }
 
-    // Constructor con parámetros
     public ConfiguracionUsuario(String idUsuario) {
         this.idUsuario = idUsuario;
     }
 
-    // Getters y Setters
     public String getIdUsuario() {
         return idUsuario;
     }
@@ -62,5 +60,13 @@ public class ConfiguracionUsuario {
 
     public void setConfiguracionSmtp(String configuracionSmtp) {
         this.configuracionSmtp = configuracionSmtp;
+    }
+
+    public Emisor getEmisor() {
+        return emisor;
+    }
+
+    public void setEmisor(Emisor emisor) {
+        this.emisor = emisor;
     }
 }
