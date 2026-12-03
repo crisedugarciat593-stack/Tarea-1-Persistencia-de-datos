@@ -16,7 +16,7 @@
         <properties>
             <property name="jakarta.persistence.jdbc.url" value="jdbc:postgresql://localhost:5432/bd_misfacturas"/>
             <property name="jakarta.persistence.jdbc.user" value="postgres"/>
-            <property name="jakarta.persistence.jdbc.password" value="valor1312*"/>
+            <property name="jakarta.persistence.jdbc.password" value="Newcomen2003*"/>
             <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
             <property name="hibernate.cache.provider_class" value="org.hibernate.cache.NoCacheProvider"/>
             <property name="jakarta.persistence.schema-generation.database.action" value="drop-and-create"/>
