@@ -1,5 +1,8 @@
-Trabajo para la materia de persistencia de datos,
-El proyecto continuará actualizándose de forma periódica con nuevas funcionalidades, mejoras en la arquitectura de persistencia con JPA y optimizaciones orientadas a las mejores prácticas de ingeniería de software.
+# Sistema de Facturación Electrónica – MISFACTURAS
 
-CRUD del proyecto
-<img width="1430" height="1148" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/9a5a7d80-3113-40fc-a12d-a132c0c790f8" />
+Trabajo para la materia de Persistencia de Datos.  
+El proyecto implementa la arquitectura Modelo-Vista-Controlador (MVC) en Java con **JPA / Hibernate** y **PostgreSQL**, incorporando operaciones CRUD transaccionales, consultas JPQL tipadas y paginación.
+
+CRUD
+<img width="886" height="743" alt="image" src="https://github.com/user-attachments/assets/b465c7c6-e94c-4c0f-b398-5996f23adc81" />
+
